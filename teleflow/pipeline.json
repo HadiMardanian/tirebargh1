@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "savedAt": "2026-12-01T17:49:57.536Z",
-  "note": null,
+  "savedAt": "2026-12-01T21:46:21.262Z",
+  "note": "نسخه v4",
   "pipeline": {
     "schema_version": "1.0",
     "meta": {
@@ -49,8 +49,8 @@
         },
         "next": "n_fall",
         "ui": {
-          "x": 638,
-          "y": 310
+          "x": 643,
+          "y": 308
         }
       }
     ]
