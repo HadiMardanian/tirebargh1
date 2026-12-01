@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "savedAt": "2026-12-01T17:49:57.536Z",
+  "note": null,
+  "pipeline": {
+    "schema_version": "1.0",
+    "meta": {
+      "name": "پشتیبانی فروشگاه",
+      "locale": "fa",
+      "description": "ربات پاسخ‌گویی و ثبت تیکت پشتیبانی با منوی شیشه‌ای و اتصال API"
+    },
+    "settings": {
+      "fallback_node": "n_fall",
+      "max_steps_per_update": 20,
+      "max_text_chars": 4096,
+      "max_caption_chars": 1024,
+      "state_ttl_seconds": 86400,
+      "rate_limit": {
+        "per_chat_per_second": 1,
+        "per_group_per_minute": 20,
+        "global_per_second": 25
+      }
+    },
+    "nodes": [
+      {
+        "id": "n_fall",
+        "type": "send.message",
+        "label": "پاسخ پیش‌فرض",
+        "config": {
+          "text": "خفه شو سیاه پوست",
+          "parse_mode": "HTML",
+          "keyboard": {
+            "type": "inline",
+            "rows": []
+          }
+        },
+        "next": null,
+        "ui": {
+          "x": 807,
+          "y": 503
+        }
+      },
+      {
+        "id": "n_2",
+        "type": "trigger.command",
+        "label": "دستور شروع",
+        "config": {
+          "command": "/start"
+        },
+        "next": "n_fall",
+        "ui": {
+          "x": 638,
+          "y": 310
+        }
+      }
+    ]
+  }
+}
